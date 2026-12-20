@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Linker Enterprise Inc. — Website design options</title>
+    <link rel="icon" href="shared/logo/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --blue: #115d9e;
+        --navy: #1b2330;
+        --yellow: #ffcb10;
+        --line: #dfe5ec;
+        --muted: #556070;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Montserrat", system-ui, sans-serif;
+        color: var(--navy);
+        background: #f4f7fa;
+        line-height: 1.6;
+      }
+      header {
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+      }
+      .wrap {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      header .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-height: 76px;
+      }
+      header img {
+        height: 40px;
+        width: auto;
+      }
+      header span {
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      .intro {
+        padding: 56px 0 32px;
+      }
+      h1 {
+        font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+        line-height: 1.2;
+        margin: 0 0 12px;
+      }
+      .intro p {
+        max-width: 680px;
+        margin: 0;
+        color: var(--muted);
+      }
+      .rule {
+        width: 56px;
+        height: 4px;
+        background: var(--yellow);
+        margin-bottom: 20px;
+      }
+      .options {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        padding-bottom: 64px;
+      }
+      .option {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        color: inherit;
+        text-decoration: none;
+        transition:
+          border-color 0.2s,
+          transform 0.2s;
+      }
+      .option:hover,
+      .option:focus-visible {
+        border-color: var(--blue);
+        transform: translateY(-3px);
+      }
+      .option:focus-visible {
+        outline: 3px solid var(--blue);
+        outline-offset: 3px;
+      }
+      .option img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 1366 / 800;
+        object-fit: cover;
+        object-position: top;
+        height: auto;
+        border-bottom: 1px solid var(--line);
+      }
+      .option div {
+        padding: 20px 22px 24px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+      .option small {
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--blue);
+      }
+      .option h2 {
+        font-size: 1.25rem;
+        margin: 4px 0 8px;
+      }
+      .option p {
+        margin: 0 0 18px;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      .option strong {
+        margin-top: auto;
+        color: var(--blue);
+        font-weight: 600;
+      }
+      .note {
+        border-top: 1px solid var(--line);
+        padding: 24px 0 48px;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      .note p {
+        margin: 0 0 6px;
+      }
+      @media (max-width: 900px) {
+        .options {
+          grid-template-columns: 1fr;
+          max-width: 560px;
+        }
+        header span {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <img
+          src="shared/logo/Linker_Logo_Horizontal.svg"
+          alt="Linker Enterprise Inc."
+          width="160"
+          height="40"
+        />
+        <span>Design review — prepared by Idzine Studio</span>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <div class="rule"></div>
+        <h1>Three homepage directions for Linker Enterprise</h1>
+        <p>
+          Each option uses your logo, colours and current content. Open each one, scroll through it
+          on your computer and phone, and tell us which direction you prefer. We can also mix
+          sections from different options.
+        </p>
+      </section>
+      <section class="options" aria-label="Design options">
+        <a class="option" href="a-industrial/">
+          <img
+            src="shared/previews/a-industrial.jpg"
+            alt="Option A homepage preview"
+            width="1366"
+            height="800"
+          />
+          <div>
+            <small>Option A</small>
+            <h2>Industrial Bold</h2>
+            <p>
+              Dark, full-width plant photography with strong uppercase headings. Feels like a
+              heavy-industry brand.
+            </p>
+            <strong>View option A &rarr;</strong>
+          </div>
+        </a>
+        <a class="option" href="b-corporate/">
+          <img
+            src="shared/previews/b-corporate.jpg"
+            alt="Option B homepage preview"
+            width="1366"
+            height="800"
+          />
+          <div>
+            <small>Option B</small>
+            <h2>Clean Corporate</h2>
+            <p>
+              Bright white and blue with plenty of space. Feels like an established engineering
+              consultancy.
+            </p>
+            <strong>View option B &rarr;</strong>
+          </div>
+        </a>
+        <a class="option" href="c-engineering/">
+          <img
+            src="shared/previews/c-engineering.jpg"
+            alt="Option C homepage preview"
+            width="1366"
+            height="800"
+          />
+          <div>
+            <small>Option C</small>
+            <h2>Engineering Spec-Sheet</h2>
+            <p>
+              Precise and technical, laid out like a drawing title block and datasheet. Signals work
+              documented to standard.
+            </p>
+            <strong>View option C &rarr;</strong>
+          </div>
+        </a>
+      </section>
+      <section class="note">
+        <p>
+          Photos marked as samples are placeholders. They will be replaced with your own project,
+          panel and site photos.
+        </p>
+        <p>This is a private preview and is hidden from search engines.</p>
+      </section>
+    </main>
+  </body>
+</html>
